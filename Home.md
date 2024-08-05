@@ -12,7 +12,7 @@ XML documentation is not available yet, but it will be added in the future when 
 
 ## Guides
 
-- [Example Boss Rush Mod](Guides/Example-Boss-Rush-Mod.md)
+- [Example Boss Rush Mod](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Example-Boss-Rush-Mod)
 
 ## FAQs
 

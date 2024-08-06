@@ -10,7 +10,7 @@ It adds a consumable item called the **Lunar Acorn** ![Lunar Acorn](https://gith
 
 | Result | Recipe | Tooltip |
 | :----: | :----: | :------ |
-| ![Lunar Acorn](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/ExampleBossRush/Textures/BossRushItem.png?raw=true)<br>2 Lunar Acorns | ![Acorn](https://terraria.wiki.gg/images/4/41/Acorn_%28old%29.png)<br>20 Acorns<br>![Celestial Sigil](https://terraria.wiki.gg/images/0/0c/Celestial_Sigil.png)<br>1 Celestial Sigil | Initiates the Boss Rush Event.<br>'Thou hast created the nut of Cthulhu.' |
+| ![Lunar Acorn](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/ExampleBossRush/Textures/BossRushItem.png?raw=true)<br>2 Lunar Acorns | ![Acorn](https://terraria.wiki.gg/images/4/41/Acorn_%28old%29.png)<br>20 Acorns<br>+<br>![Celestial Sigil](https://terraria.wiki.gg/images/0/0c/Celestial_Sigil.png)<br>1 Celestial Sigil | Initiates the Boss Rush Event.<br>'Thou hast created the nut of Cthulhu.' |
 
 ## Boss Rush Event
 

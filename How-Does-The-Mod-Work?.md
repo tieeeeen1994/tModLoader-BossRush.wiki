@@ -37,8 +37,18 @@ Below is a state machine of how the states would change from one to another base
 
 ![State Machine](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/Others/state-machine-boss-rush-system.svg?raw=true)
 
+### Flexibility & Privacy
+
+The Boss Rush System has limited accessibilities
+
 ## Data Structures
 
 The API uses structs to store different kinds of data. The main struct that will be fed into the system is called `BossData`. It contains all the necessary information for the system to spawn a boss in each stage. One `BossData` can be treated to as one stage.
 
 Inside `BossData` are more structs and other data types. Check the page about [adding bosses in Boss Rush Event](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Adding-Boss-To-Boss-Rush-Event) for more information about this.
+
+## Multiplayer Support
+
+The API is designed to work in multiplayer. The system **only runs on the server**. The server will send packets to the clients when the server's boss rush system changes states. This is to prevent desync issues. Even when only the server is runnng the boss rush system, the clients will still have the synchronized fields for checking; meaning, *there is no need to use `ModPacket` for checking server variables*. Client-sided code may also check the local boss rush system's fields and properties without issues.
+
+It is important to note that this is not related to desync issues that may happen in certain boss fights, especially the modded ones. This is a different issue that is not related to the API. All vanilla bosses are by default multiplayer-compatible.

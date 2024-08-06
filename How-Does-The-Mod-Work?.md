@@ -37,9 +37,13 @@ Below is a state machine of how the states would change from one to another base
 
 ![State Machine](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/Others/state-machine-boss-rush-system.svg?raw=true)
 
-### Flexibility & Privacy
+### Flexibility & Accessibility
 
-The Boss Rush System has limited accessibilities
+The Boss Rush System has limited accessors. It only exposes readonly fields through properties to avoid direct manipulation of the system to prevent unforeseen issues. It has public methods to easily manage the system; the rest can be left to the inner workings of the system.
+
+In that regard, the system is not really flexible to its inner workings. The flexibility the API highlights is more on the wide support for modded bosses which can be covered by `BossData` struct.
+
+The mod is safely wrapped around proper accessors. However, nothing is impossible; if necessary, reflection can allow direct manipulation of the system. This is not recommended, though. If there is valid reason, then please raise an issue in the repository. It will be accounted for.
 
 ## Data Structures
 

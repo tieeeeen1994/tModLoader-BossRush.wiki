@@ -1,0 +1,44 @@
+# How does the mod work?
+
+It is helpful to describe what the mod does in order to visualize what we can do with the API. This page will contain information on how the mod works.
+
+## Mod Namespace
+
+The API is all wrapped in `BossRushAPI` namespace. This is to prevent any conflicts with other mods that may have the same class names. To easily access the code from the API, simply add `using BossRushAPI;` in a `.cs` file.
+
+```csharp
+using BossRushAPI;
+
+namespace MyMod;
+
+public class MyModItem : ModItem
+{
+    // ...
+}
+```
+
+## Boss Rush System
+
+The `BossRushSystem` is a class that inherits from tModLoader's `ModSystem`. It is the main class that handles the boss rush event. It is better treated as a singleton class. tModLoader handles the instantiation so it is not important to worry about it. To access the instance of the class, use `BossRushSystem.Instance`. There is also a shorter version for it: `BossRushSystem.I`.
+
+### States
+
+The system relies on states. We have different states represented in `byte`. They determine how the system will behave.
+
+| State | Description |
+| :---: | :---------- |
+| `Off` | The system is off and not active. |
+| `On` | The system is initializing. This is where bosses are actively inserted into a `Queue<BossData>` before commencing the boss rush event. |
+| `Prepare` | The start phase of a stage. This phase is responsible mainly for spawning the next boss in the queue. |
+| `Run` | Depicts that the system is currently running with players fighting the boss of a stage. In this phase, the system actively checks if players are all dead, bosses have despawned, or bosses are defeated properly. |
+| `End` | Marks the end of the event. The system will clean and revert to initial values. |
+
+Below is a state machine of how the states would change from one to another based on major events that can happen in the system.
+
+![State Machine](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/Others/state-machine-boss-rush-system.svg?raw=true)
+
+## Data Structures
+
+The API uses structs to store different kinds of data. The main struct that will be fed into the system is called `BossData`. It contains all the necessary information for the system to spawn a boss in each stage. One `BossData` can be treated to as one stage.
+
+Inside `BossData` are more structs and other data types. Check the page about [adding bosses in Boss Rush Event](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Adding-Boss-To-Boss-Rush-Event) for more information about this.

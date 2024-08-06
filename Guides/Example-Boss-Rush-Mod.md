@@ -12,6 +12,8 @@ It adds a consumable item called the **Lunar Acorn** ![Lunar Acorn](https://gith
 | :----: | :----: | :------ |
 | ![Lunar Acorn](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/ExampleBossRush/Textures/BossRushItem.png?raw=true)<br>2 Lunar Acorns | ![Acorn](https://terraria.wiki.gg/images/4/41/Acorn_%28old%29.png)<br>20 Acorns<br>![Celestial Sigil](https://terraria.wiki.gg/images/0/0c/Celestial_Sigil.png)<br>1 Celestial Sigil | Initiates the Boss Rush Event.<br>'Thou hast created the nut of Cthulhu.' |
 
+## Boss Rush Event
+
 Bosses spawned in Boss Rush Event will have their stats buffed and some will have additional attacks. The expected power from the player is to use end-game gear, so the bosses are balanced around them. The order of bosses is as follows.
 
 1. King Slime
@@ -34,3 +36,7 @@ Bosses spawned in Boss Rush Event will have their stats buffed and some will hav
 Those specified with an `or` will still spawn the bosses. After defeating the chosen boss, the event will then spawn the other remaning items in the same `or` group. This is to create randomness in the order of spawning.
 
 For example, after defeating Deerclops, either Eater of Worlds or Brain of Cthulhu will spawn. Let's say Brain of Cthulhu spawned. After defeating Brain of Cthulhu, the event will then spawn Eater of Worlds next.
+
+## Boss Changes
+
+WIP. Example Boss Rush Mod is still being actively balanced. Stay tuned!

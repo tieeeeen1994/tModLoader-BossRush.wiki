@@ -4,7 +4,7 @@ Welcome!
 
 Here, you will find information on how to use the API.
 
-***TAKE NOTE THAT THE WIKI IS STILL BEING BUILT. IT IS NOT YET COMPLETE!***
+**TAKE NOTE THAT THE WIKI IS STILL BEING BUILT. IT IS NOT YET COMPLETE!**
 
 ## Getting Started
 
@@ -15,6 +15,9 @@ XML documentation is not available yet, but it will be added in the future when 
 ## Guides
 
 - [Example Boss Rush Mod](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Example-Boss-Rush-Mod)
+- [Adding Boss to Boss Rush Event](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Adding-Boss-To-Boss-Rush-Event)
+- [Toggling the Boss Rush Event](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Toggling-The-Boss-Rush-Event)
+- [Exposed Helpers](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Exposed-Helpers)
 
 ## FAQs
 

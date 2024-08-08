@@ -40,8 +40,49 @@ Consider the code above. Using this code, when the Boss Rush Event is toggled on
 The `BossData` struct contains all the necessary information to spawn the boss properly. Within it are more structs. This section will describe them one by one. You only need to pay attention to the constructors.
 
 ```csharp
-
+public BossData(
+    List<int> types,
+    List<int> subTypes = null,
+    Rectangle? spawnOffset = null,
+    ModifiedAttributes? modifiedAttributes = null,
+    SpawnAttributes? spawnAttributes = null,
+    TimeContext? timeContext = null,
+    PlaceContext? placeContext = null,
+    Message? startMessage = null,
+    Message? defeatMessage = null
+)
 ```
+
+### `List<int> types`
+
+This is a required parameter. It is a list of NPC IDs that will be the basis of spawning the bosses at the start of the Boss Rush Stage.
+
+Modded content is also supported so long as the type given to this parameter is correct. One may use tModLoader's `ModContent.NPCType<ModNPC>()` to get the NPC ID of a modded NPC.
+
+For example, `[NPCID.Spazmatism, NPCID.Retinazer]` will spawn the Twins. `[NPCID.King]` will spawn King Slime.
+
+For modded content, tModLoader has a [comprehensive guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) on how to get the NPC ID of a modded NPC.
+
+The bosses here are required to be defeated by players to progress to the next Boss Rush Stage.
+
+### `List<int> subTypes = null`
+
+Optional parameter that also represent a list of NPC IDs. These are NPCs that are tracked through a boss rush stage. These NPCs are also required to be defeated to progress to the next Boss Rush Stage. The key differences from the required `types` parameter are as follows.
+
+1. They will not be spawned by the Boss Rush System at the start of the Boss Rush Stage.
+2. They will be tracked by the Boss Rush System if they are spawned through boss logic or other phases of the stage.
+
+These are compatible with bosses with *transforming types*, or boss minions. For example, if we use `[NPCID.KingSlime]` for `types` and `[NPCID.BlueSlime]` for `subTypes`, then the system will track all blue slimes that is spawned from King Slime, and King Slime and all blue slimes must be defeated in order to progress to the next stage.
+
+If the parameter is null, then the system will not track any subtypes.
+
+### `Rectangle? spawnOffset = null`
+
+This is an optional parameter that represents the offset of the boss from the *target* player. It is a rectangle because the spawn offset is randomized. It selects a random point within the rectangle to use as a spawn position.
+
+The *target* player will always be the one with the highest `aggro` stat. If there are multiple players with the highest `aggro` stat, then the target will be randomly selected among the players with the highest `aggro` stat.
+
+The basis of the offset is the target player's `Center`. If we have a `new Rectangle(0, 0, 100, 100)`, then it will look like the the image below:
 
 WIP
 

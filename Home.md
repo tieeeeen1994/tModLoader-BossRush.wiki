@@ -8,7 +8,14 @@ Here, you will find information on how to use the API.
 
 ## Getting Started
 
-To get started working with the API, you will need to add a reference to the Boss Rush API DLL file into an existing mod project. To obtain the DLL file, you can download it in the [Releases](https://github.com/tieeeeen1994/tModLoader-BossRush/releases) section of this repository.
+To get started working with the API, you will need to add a reference to the Boss Rush API DLL file into an existing mod project. To obtain the DLL file, you can use tModLoader's Extract feature. Follow these steps:
+
+1. Open tModLoader.
+2. Click `Workshop`.
+3. Click `Manage Mods`.
+4. Find the Boss Rush API mod from the list. Once found, click the `?` button on the right side.
+5. At the bottom of the description box, click the `Extract` button.
+6. A folder should open through File Explorer. The DLL file will be there.
 
 ## Guides
 

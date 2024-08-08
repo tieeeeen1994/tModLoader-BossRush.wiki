@@ -84,6 +84,12 @@ The *target* player will always be the one with the highest `aggro` stat. If the
 
 The basis of the offset is the target player's `Center`. If we have a `new Rectangle(0, 0, 100, 100)`, then it will look like the the image below:
 
+![Spawn Offset Visual](https://github.com/tieeeeen1994/tModLoader-BossRush/blob/main/Others/spawn-offset.png?raw=true)
+
+### `ModifiedAttributes? modifiedAttributes = null`
+
+The `ModifiedAttributes` struct stores the buffs in stats. It contains boosts (or nerfs) for damage, defense and life only.
+
 WIP
 
 ## When to add the Bosses

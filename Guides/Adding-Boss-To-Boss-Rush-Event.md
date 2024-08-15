@@ -220,4 +220,4 @@ The `BossData` struct can accept a `null` value for `Message? startMessage` and 
 
 It is best to ad the code which uses `BossRushSystem.AddBoss` before the `BossRushSystem.ToggleBossRush` method is called. This is to ensure that the bosses are always added to the queue before the event starts.
 
-**Do not add bosses to the queue during initialization of your mod.** The Boss Rush System will recognize the bossses you added at first, but if the Boss Rush Event is commenced again, the bosses will not spawn. This is due to the Boss Rush System cleaning all the related data structures when the event is toggled off. This will make the support for multiple boss rush mods that uses the same API compatible with each other.
+**Do not add bosses to the queue during initialization of your mod.** The Boss Rush System will recognize the bosses you added at first, but if the Boss Rush Event is commenced again, the bosses will not spawn. This is due to the Boss Rush System cleaning all the related data structures when the event is toggled off. This will make the support for multiple boss rush mods that uses the same API compatible with each other.

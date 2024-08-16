@@ -4,7 +4,7 @@ Welcome!
 
 Here, you will find information on how to use the API.
 
-**TAKE NOTE THAT THE WIKI IS STILL BEING BUILT. IT IS NOT YET COMPLETE!**
+If you have issues about the mods (API and Example Boss Rush), please create an issue.
 
 ## Getting Started
 

@@ -35,6 +35,8 @@ AddBoss(1, new([NPCID.KingSlime]))
 
 Consider the code above. Using this code, when the Boss Rush Event is toggled on, King Slime will spawn first as the first stage. Next, either the Twins or the Destroyer will spawn. For example, let's say the Twins spawned first. After defeating the Twins, Destroyer will spawn next. If Destroyer was spawned first instead of Twins, then the Twins will spawn next after the defeat of Destroyer. If they have the same position number, the system will randomize them in any order of spawning until all bosses registered in that position are exhausted, only then will the system proceed to the next position number.
 
+Another thing to note is that this only works when the Boss Rush Event is inactive. Dynamically adding bosses during the Boss Rush Event is not possible. This is to prevent any issues that may arise from direct manipulation of the queue.
+
 ## BossData Struct
 
 The `BossData` struct contains all the necessary information to spawn the boss properly. Within it are more structs. This section will describe them one by one. You only need to pay attention to the constructors.

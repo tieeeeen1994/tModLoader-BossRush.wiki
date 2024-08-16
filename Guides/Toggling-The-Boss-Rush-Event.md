@@ -57,4 +57,4 @@ else
 
 ## When to Toggle the Event
 
-You can toggle it freely. Of course, the world should be loaded already when toggling takes place. An item that toggles the event, an NPC interaction, meting certain conditions, you name it!
+You can toggle it freely. Of course, the world should be loaded already when toggling takes place. An item that toggles the event, an NPC interaction, meeting certain conditions, you name it!

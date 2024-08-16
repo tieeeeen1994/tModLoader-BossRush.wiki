@@ -17,13 +17,6 @@ To get started working with the API, you will need to add a reference to the Bos
 5. At the bottom of the description box, click the `Extract` button.
 6. A folder should open through File Explorer. The DLL file will be there.
 
-## Guides
-
-- [Example Boss Rush Mod](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Example-Boss-Rush-Mod)
-- [Adding Boss to Boss Rush Event](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Adding-Boss-To-Boss-Rush-Event)
-- [Toggling the Boss Rush Event](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Toggling-The-Boss-Rush-Event)
-- [Exposed Helpers](https://github.com/tieeeeen1994/tModLoader-BossRush/wiki/Exposed-Helpers)
-
 ## FAQs
 
 ### Why the need for a hard dependency?

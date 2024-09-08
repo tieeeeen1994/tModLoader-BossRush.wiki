@@ -21,7 +21,7 @@ To get started working with the API, you will need to add a reference to the Bos
 
 ### Why the need for a hard dependency?
 
-It makes our lives much easier in the long run. The API mod will take much resources anyway since it is just a system that handles the event. Everything else is up to the implementation of the mods using this API.
+It makes our lives much easier in the long run. The API mod won't take much resources anyway since it is just a system that handles the event. Everything else is up to the implementation of the mods using this API.
 
 ### Why not use a soft dependency?
 
